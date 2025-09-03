@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <h1>FORMULÁRIO COMPLETO</h1>
+    <hr>
+
+    <form action="/enviar-dados" method="post">
+        <fieldset>
+
+            <legend>Informações Pessoais</legend>
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome"
+            placeholder="Digite seu nome" required><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email"
+            placeholder="seu-email@exemplo.com" required><br>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha"
+            required><br>
+
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade"
+            min="16" max="99"><br>
+
+            <label for="data-nascimento">Data Nascimento:</label>
+            <input type="date" id="data-nascimento"
+            name="data-nascimento"><br>
+
+            <label for="genero">Gênero:</label>
+            <select name="genero" id="genero">
+                <option value="Masculino">Masculino</option>
+                <option value="Feminino">Feminino</option><br>
+            </select>    
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Outras informações</legend>
+            <details>
+                <summary>Oque é um Formulário?</summary>
+                <p>tudo aquilo que contém qualquer fórmula, qualquer formalidade a observar, qualquer profissão de fé.</p>
+            </details><br>
+            <label for="hora-cadastro">Horario preferido para contato:</label>
+            <input type="time" id="hora-cadastro" name="hora-cadastro">
+
+            <button type="submit">Cadastrar</button>
+
+        </fieldset>
+
+
+    
+</body>
+</html>
+
+
